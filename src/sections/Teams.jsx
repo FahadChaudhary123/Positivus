@@ -68,7 +68,11 @@ export default function Team() {
             <div className="team-top">
               <div className="avatar-wrapper">
                 <span className="blob" />
-                <img src={member.image} alt={member.name} />
+                <img
+                  src={member.image}
+                  alt={member.name}
+                  loading="lazy"
+                />
               </div>
 
               <div className="linkedin">in</div>
