@@ -1,0 +1,138 @@
+/* Global safety */
+* {
+  box-sizing: border-box;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* Section */
+.testimonials {
+  padding: 6rem 2rem;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* Header */
+.testimonials-header {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.badge {
+  background: #b9ff66;
+  padding: 0.5rem 1rem;
+  font-weight: 400;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.testimonials-header p {
+  max-width: 720px;
+  font-size: 14px;
+}
+
+/* Slider shell */
+.slider {
+  position: relative;
+  background: #0f111a;
+  border-radius: 32px;
+  padding: 4rem 2rem;
+  overflow: hidden; /* 🔑 hard stop */
+}
+
+/* Viewport */
+.viewport {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Track */
+.track {
+  display: flex;
+  width: 100%;
+  transition: transform 0.5s ease;
+}
+
+/* Slide = EXACT viewport width */
+.slide {
+  min-width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Card */
+.card {
+  max-width: 900px;
+  width: 100%;
+}
+
+/* Bubble */
+.bubble {
+  border: 1px solid #b9ff66;
+  border-radius: 24px;
+  padding: 2rem;
+  color: #fff;
+  line-height: 1.6;
+  word-wrap: break-word;
+}
+
+/* Author */
+.author {
+  margin-top: 1.5rem;
+}
+
+.author strong {
+  color: #b9ff66;
+  display: block;
+}
+
+.author span {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+/* Nav */
+.nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+.nav.left { left: 1.5rem; }
+.nav.right { right: 1.5rem; }
+
+/* Dots */
+.dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+  gap: 0.5rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #444;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #b9ff66;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .testimonials-header {
+    flex-direction: column;
+  }
+
+  .nav {
+    display: none;
+  }
+}

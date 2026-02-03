@@ -1,0 +1,137 @@
+/* ===== Base ===== */
+.navbar {
+  width: 100%;
+  background: #fff;
+  padding: 6px 0;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ===== Logo ===== */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar-logo img {
+  width: 108px;
+}
+
+/* ===== Menu ===== */
+.navbar-menu {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  align-items: center;
+}
+
+.navbar-menu li {
+  font-family: 'Space Grotesk', sans-serif; /* Font */
+  font-weight: 400;                        /* Weight */
+  font-style: normal;                       /* Style */
+  font-size: 20px;                          /* Size */
+  line-height: 28px;                        /* Line height */
+  letter-spacing: 0%;                       /* Letter spacing */
+  color: #000000;                           /* Text color */
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Optional: underline effect on hover */
+.navbar-menu li::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #B9FF66;
+  transition: width 0.3s ease;
+}
+
+.navbar-menu li:hover::after {
+  width: 100%;
+}
+
+/* ===== Button Styling ===== */
+.navbar-menu li button {
+  padding: 12px 22px;
+  background: transparent;
+  border: 1.5px solid #000;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  color:#000;
+}
+
+.navbar-menu li button:hover {
+  background: #B9FF66;
+  border-color: #B9FF66;
+}
+
+/* ===== Hamburger ===== */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 24px;
+  height: 2px;
+  background: #000;
+  transition: 0.3s;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .navbar-menu {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px;
+    display: none;
+  }
+
+  .navbar-menu.active {
+    display: flex;
+  }
+
+  .navbar-menu li.desktop-btn {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .navbar-menu li.mobile-btn {
+    display: block;
+  }
+}
+
+/* Desktop */
+@media (min-width: 769px) {
+  .navbar-menu li.mobile-btn {
+    display: none;
+  }
+
+  .navbar-menu li.desktop-btn {
+    display: block;
+  }
+}

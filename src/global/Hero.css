@@ -1,0 +1,182 @@
+.hero {
+  padding: 80px 24px;
+  background: #fff;
+}
+
+.hero-container {
+  max-width: 1200px; /* Approximates 1440px with padding */
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Left Content */
+.hero-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-content h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 60px;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 24px;
+  color: #000;
+}
+
+.hero-content p {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 400;
+  margin-bottom: 32px;
+  color: #000;
+}
+
+.cta-btn {
+  padding: 14px 28px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: none;
+  background-color: #000;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 500;
+  margin-bottom: 32px;
+  display: inline-block;
+}
+
+.cta-btn:hover {
+  background-color: #B9FF66;
+  color: #000;
+}
+
+/* Logos Section - Updated with your specifications */
+.hero-logos-section {
+  width: 1200px; /* Fixed width as specified */
+  max-width: 100%; /* Ensures it doesn't overflow on smaller screens */
+  height: 48px; /* Fixed height as specified */
+  display: flex;
+  justify-content: space-evenly; /* As specified */
+  align-items: center;
+  opacity: 1; /* As specified */
+  padding-right: 100px; /* As specified */
+  padding-left: 100px; /* As specified */
+  margin: 0 auto; /* Centers the section */
+  transform: rotate(0deg); /* angle: 0 deg */
+  margin-top: 48px; /* Add some spacing from the button */
+}
+
+.logos-label {
+  display: none; /* Hide the label if you want pure logo section */
+}
+
+.hero-logos {
+  width: 100%; /* Takes full width of parent */
+  display: flex;
+  justify-content: space-between; /* Distributes logos evenly */
+  align-items: center;
+  gap: 100px; /* Remove gap since we're using space-between */
+}
+
+.hero-logos img {
+  height: 34px; /* Keep height consistent */
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: all 0.3s ease;
+  flex-shrink: 0; /* Prevents logos from shrinking */
+}
+
+.hero-logos img:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+/* Right Image */
+.hero-image {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+  max-height: 400px;
+}
+
+/* Responsive */
+@media (max-width: 1440px) {
+  .hero-logos-section {
+    width: 100%; /* Make responsive on smaller screens */
+    padding-right: 50px;
+    padding-left: 50px;
+  }
+}
+
+@media (max-width: 992px) {
+  .hero-container {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+    line-height: 100%;
+  }
+
+  .hero-content p {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .hero-logos-section {
+    height: auto; /* Allow height to adjust */
+    padding-right: 24px;
+    padding-left: 24px;
+    justify-content: center; /* Center on mobile */
+  }
+
+  .hero-logos {
+    justify-content: center;
+    flex-wrap: wrap; /* Allow wrapping on mobile */
+    gap: 24px; /* Add gap back for mobile */
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 36px;
+    line-height: 100%;
+  }
+
+  .hero-logos-section {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-content h1 {
+    font-size: 32px;
+  }
+  
+  .hero-logos {
+    gap: 16px;
+  }
+  
+  .hero-logos img {
+    height: 20px;
+  }
+}

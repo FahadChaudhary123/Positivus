@@ -1,0 +1,263 @@
+.services {
+  padding: 120px 100px;
+  background: #fff;
+}
+
+.services-container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* ================= HEADER ================= */
+
+.services-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 80px;
+}
+
+.services-title span {
+  display: inline-block;
+  background: #b9ff66;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.services-subtitle {
+  max-width: 700px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 18px;
+  line-height: 140%;
+  color: #4a4a4a;
+}
+
+/* ================= GRID / CAROUSEL ================= */
+
+/* Desktop grid */
+.services-carousel {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+/* Tablet & Mobile → Carousel */
+/* Tablet */
+@media (max-width: 1024px) {
+  .services-carousel {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 20px;
+  }
+
+  .services-carousel::-webkit-scrollbar {
+    display: none;
+  }
+
+  .service-card {
+    min-width: 340px;
+    scroll-snap-align: start;
+  }
+}
+
+
+/* ================= CARD ================= */
+
+.service-card {
+  padding: 40px;
+  border-radius: 24px;
+  border: 1.5px solid #000;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Variants */
+.service-card.light {
+  background: #f3f3f3;
+}
+
+.service-card.green {
+  background: #b9ff66;
+}
+
+.service-card.dark {
+  background: #191a23;
+  color: #fff;
+}
+
+/* Title pill */
+.service-title-card span {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 8px;
+  background: #b9ff66;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.service-card.green .service-title-card span {
+  background: #fff;
+}
+
+.service-card.dark .service-title-card span {
+  background: #fff;
+  color: #000;
+}
+
+/* Icon */
+.service-icon {
+  width: 160px;
+  align-self: flex-end;
+}
+
+/* Learn more */
+.service-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  color: inherit;
+}
+
+.arrow-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-card.dark .arrow-circle {
+  background: #b9ff66;
+  color: #000;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .services {
+    padding: 80px 40px;
+  }
+
+  .services-header {
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .services {
+    padding: 48px 16px;
+  }
+
+  .services-header {
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+
+  .services-title span {
+    font-size: 24px;
+    padding: 6px 12px;
+  }
+
+  .services-subtitle {
+    font-size: 15px;
+    line-height: 140%;
+  }
+
+  /* Mobile carousel tuning */
+  .services-carousel {
+    gap: 16px;
+  }
+
+  .service-card {
+    min-width: 88%;
+    padding: 24px;
+    border-radius: 20px;
+  }
+
+  .service-title-card span {
+    font-size: 18px;
+    padding: 5px 10px;
+  }
+
+  .service-icon {
+    width: 100px;
+  }
+
+  .arrow-circle {
+    width: 32px;
+    height: 32px;
+  }
+}
+/* ================= ULTRA SMALL DEVICES ================= */
+/* iPhone SE, 320px devices, old Androids */
+
+@media (max-width: 350px) {
+  .services {
+    padding: 40px 12px;
+  }
+
+  .services-header {
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+
+  .services-title span {
+    font-size: 22px;
+    padding: 6px 10px;
+  }
+
+  .services-subtitle {
+    font-size: 14px;
+    line-height: 135%;
+  }
+
+  /* Carousel */
+  .services-carousel {
+    gap: 12px;
+    padding-right: 8%;
+  }
+
+  .service-card {
+    min-width: 94%;
+    padding: 20px;
+    min-height: 260px;
+    border-radius: 18px;
+  }
+
+  .service-title-card span {
+    font-size: 17px;
+    padding: 4px 8px;
+  }
+
+  .service-icon {
+    width: 88px;
+  }
+
+  .service-link {
+    font-size: 14px;
+    gap: 8px;
+  }
+
+  .arrow-circle {
+    width: 28px;
+    height: 28px;
+    font-size: 14px;
+  }
+}

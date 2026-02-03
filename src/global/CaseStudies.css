@@ -1,0 +1,224 @@
+/* ========================= */
+/* Section */
+/* ========================= */
+
+.case-section {
+  padding: 90px 70px;
+  font-family: "Space Grotesk", sans-serif;
+  background: #fff;
+}
+
+/* ========================= */
+/* Header */
+/* ========================= */
+
+.case-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+.case-badge {
+  background: #b8ff4e;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.case-subtitle {
+  max-width: 520px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #3a3a3a;
+}
+
+/* ========================= */
+/* Desktop Box */
+/* ========================= */
+
+.case-box {
+  background: linear-gradient(180deg, #181a22 0%, #12141a 100%);
+  border-radius: 60px;
+
+  padding: 60px 80px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 60px;
+
+  max-width: 1200px;   /* KEY: keeps layout compact */
+  margin: 0 auto;
+}
+
+/* ========================= */
+/* Cards */
+/* ========================= */
+
+.case-card {
+  max-width: 260px;
+  width: 100%;
+
+  color: #fff;
+
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.case-card p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #e3e3e3;
+}
+
+/* ========================= */
+/* Divider */
+/* ========================= */
+
+.divider {
+  width: 1px;
+  height: 110px;
+  background: rgba(255, 255, 255, 0.35);
+  flex-shrink: 0;
+  display: none;
+}
+
+/* ========================= */
+/* Link */
+/* ========================= */
+
+.case-link {
+  color: #b8ff4e;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  transition: 0.3s ease;
+}
+
+.case-link:hover {
+  gap: 14px;
+}
+
+/* ========================= */
+/* Carousel (Mobile) */
+/* ========================= */
+
+.case-carousel {
+  position: relative;
+  background: linear-gradient(180deg, #181a22 0%, #12141a 100%);
+  border-radius: 50px;
+  padding: 50px 40px;
+  overflow: hidden;
+}
+
+.carousel-track {
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel-inner {
+  display: flex;
+  transition: transform 0.45s ease;
+}
+
+.carousel-card {
+  min-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  color: #fff;
+}
+
+.carousel-card p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #e3e3e3;
+}
+
+/* ========================= */
+/* Carousel Buttons */
+/* ========================= */
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 34px;
+  height: 34px;
+
+  background: rgba(184, 255, 78, 0.12);
+  border: none;
+  border-radius: 50%;
+
+  color: #b8ff4e;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.carousel-btn.left {
+  left: 18px;
+}
+
+.carousel-btn.right {
+  right: 18px;
+}
+
+/* ========================= */
+/* Show / Hide */
+/* ========================= */
+
+.desktop-view {
+  display: flex;
+}
+
+.mobile-view {
+  display: none;
+}
+
+/* ========================= */
+/* Tablet */
+/* ========================= */
+
+@media (max-width: 992px) {
+  .desktop-view {
+    display: none;
+  }
+
+  .mobile-view {
+    display: block;
+  }
+
+  .case-section {
+    padding: 70px 40px;
+  }
+}
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+
+@media (max-width: 600px) {
+  .case-section {
+    padding: 50px 20px;
+  }
+
+  .case-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .case-subtitle {
+    font-size: 14px;
+  }
+}
